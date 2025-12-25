@@ -244,4 +244,4 @@ Extracted Max: 5
 Enter your choice: 4
 MaxHeap elements: 4 3 2 1
 Enter your choice: 9
-Exiting…*/
+Exitingâ€¦*/
